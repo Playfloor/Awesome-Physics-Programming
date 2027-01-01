@@ -41,6 +41,8 @@
 
 - ### :book: [Game Physics in One Weekend Book Series by Gregory Hodges](https://gamephysicsweekend.github.io/)
 
+- ### :robot: [BotsTest AI Lab — Browser 3D Physics & Robotics Simulation Lab (MuJoCo WASM + Rapier3D)](https://ai.botstest.com/)
+
 ## :yin_yang: Computer Programming
 
 - ### :man_technologist: [JAX for Molecular Dynamics](https://github.com/google/jax-md)
